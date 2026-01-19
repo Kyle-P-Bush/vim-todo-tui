@@ -10,9 +10,7 @@ A fully functional terminal-based todo list application with VIM-style keybindin
 todo-tui/
 ├── main.go                    # Entry point (3.8 KB)
 ├── go.mod                     # Go module definition
-├── go.sum                     # Dependency checksums
 ├── README.md                  # Comprehensive documentation
-├── quickstart.sh              # Quick start guide
 │
 ├── models/                    # Core data structures
 │   ├── todo.go               # Todo item & VIM mode definitions
@@ -116,11 +114,6 @@ go build -o todo-tui .
 ### Running
 ```bash
 ./todo-tui
-```
-
-### Quick Start
-```bash
-./quickstart.sh
 ```
 
 ### Development

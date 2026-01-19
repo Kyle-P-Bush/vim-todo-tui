@@ -1,0 +1,22 @@
+# Compiled binary
+todo-tui
+
+# Go build artifacts
+*.test
+*.out
+
+# Go dependency checksums
+go.sum
+
+# macOS system files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Debug files
+debug
